@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: fastapi-container
-          image: jeminthomas/fastapi-app:latest
+          image: jeminthomas/fastapi-app:2
           imagePullPolicy: Always
 
           ports:
